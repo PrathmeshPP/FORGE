@@ -40216,6 +40216,3564 @@
         }
       },
       "walkthrough_ready": false
+    },
+    {
+      "id": "prev_tsdf_b314_191043",
+      "scene_name": "prev_tsdf_b314_191043",
+      "display_name": "HOSTEL ROOM B-314 \u2014 PRE-V2 TSDF",
+      "subtitle": "88 Frames | Pre-V2 Global TSDF (5e63c34) | 90.8% Photo Cov | WALKTHROUGH_READY",
+      "category": "Indoor Architecture",
+      "acceptance_status": "PRODUCTION_PASS",
+      "acceptance_label": "PRE-V2 TSDF WORKFLOW (WALKTHROUGH_READY)",
+      "description": "Reconstructed with the pre-V2 generalized TSDF pipeline (git 5e63c34). 256,666 triangles, 90.8% photographic coverage, 0 OOR UVs, 48.19 MB GLB.",
+      "vertex_count": 136090,
+      "triangle_count": 256666,
+      "default_representation": "gltf_glb",
+      "representations": {
+        "gltf_glb": {
+          "type": "glb",
+          "label": "Textured TSDF GLB (48.19 MB, 0 OOR UVs)",
+          "glb_url": "/outputs/indoor/prev_tsdf_b314_191043/room_photographic_model.glb",
+          "file_size_bytes": 50528472,
+          "sha256": "5affbd50543808823a9839dcf5400c038dfebb2ac0b07723d86e2b61ca4492e3",
+          "available": true
+        },
+        "textured_obj": {
+          "type": "obj",
+          "label": "Wavefront OBJ + MTL",
+          "obj_url": "/outputs/indoor/prev_tsdf_b314_191043/room_photographic_model_canonical.obj",
+          "mtl_url": "/outputs/indoor/prev_tsdf_b314_191043/room_photographic_model_canonical.mtl",
+          "file_size_bytes": 32040103,
+          "available": true
+        },
+        "photographic_ply": {
+          "type": "ply",
+          "label": "Photographic Vertex PLY",
+          "ply_url": "/outputs/indoor/prev_tsdf_b314_191043/room_photographic_model.ply",
+          "available": true
+        }
+      },
+      "initial_camera": {
+        "position": [
+          1.186,
+          0.744,
+          1.245
+        ],
+        "target": [
+          -0.002,
+          0.002,
+          0.057
+        ]
+      },
+      "reconstruction_run_id": "prev_tsdf_b314_191043",
+      "source_video_provenance": {
+        "path": "C:\\Users\\25beevdt025\\Downloads\\WhatsApp Video 2026-11-01 at 19.10.43.mp4",
+        "sha256": "de9ae93a43cb15eaa62339d159d920592439d827a587851c1ed45b5d42052454"
+      },
+      "navigation_metadata": {
+        "scene_id": "prev_tsdf_b314_191043",
+        "reconstructed_model_url": "/outputs/indoor/prev_tsdf_b314_191043/room_photographic_model.glb",
+        "bounds_xyz": [
+          -0.61,
+          -0.371,
+          -0.768,
+          0.607,
+          0.375,
+          0.882
+        ],
+        "floor_y": -0.329,
+        "ceiling_y": 0.871,
+        "room_height_m": 1.2,
+        "eye_height": 0.211,
+        "spawn_position": [
+          0.034,
+          0.211,
+          0.467
+        ],
+        "spawn_yaw_deg": -19.2,
+        "walkable_bounds_2d": [
+          -0.56,
+          -0.718,
+          0.557,
+          0.832
+        ],
+        "collision_obstacles": [
+          {
+            "id": "furniture_0_0",
+            "name": "Furnishing Block (furniture_0_0)",
+            "type": "obstacle",
+            "bounds": [
+              -0.51,
+              -0.668,
+              -0.345,
+              -0.478
+            ],
+            "height_range": [
+              -0.267,
+              0.33
+            ],
+            "label": "Obstacle (0.60m)"
+          },
+          {
+            "id": "furniture_0_4",
+            "name": "Furnishing Block (furniture_0_4)",
+            "type": "obstacle",
+            "bounds": [
+              -0.509,
+              0.474,
+              -0.345,
+              0.539
+            ],
+            "height_range": [
+              -0.269,
+              0.35
+            ],
+            "label": "Obstacle (0.62m)"
+          },
+          {
+            "id": "furniture_0_5",
+            "name": "Furnishing Block (furniture_0_5)",
+            "type": "obstacle",
+            "bounds": [
+              -0.509,
+              0.541,
+              -0.341,
+              0.773
+            ],
+            "height_range": [
+              -0.268,
+              0.357
+            ],
+            "label": "Obstacle (0.63m)"
+          },
+          {
+            "id": "furniture_1_0",
+            "name": "Furnishing Block (furniture_1_0)",
+            "type": "obstacle",
+            "bounds": [
+              -0.338,
+              -0.667,
+              -0.177,
+              -0.502
+            ],
+            "height_range": [
+              -0.195,
+              0.33
+            ],
+            "label": "Obstacle (0.52m)"
+          },
+          {
+            "id": "furniture_1_4",
+            "name": "Furnishing Block (furniture_1_4)",
+            "type": "obstacle",
+            "bounds": [
+              -0.337,
+              0.394,
+              -0.171,
+              0.538
+            ],
+            "height_range": [
+              -0.269,
+              0.335
+            ],
+            "label": "Obstacle (0.60m)"
+          },
+          {
+            "id": "furniture_1_5",
+            "name": "Furnishing Block (furniture_1_5)",
+            "type": "obstacle",
+            "bounds": [
+              -0.34,
+              0.542,
+              -0.171,
+              0.773
+            ],
+            "height_range": [
+              -0.269,
+              0.328
+            ],
+            "label": "Obstacle (0.60m)"
+          },
+          {
+            "id": "furniture_3_0",
+            "name": "Furnishing Block (furniture_3_0)",
+            "type": "obstacle",
+            "bounds": [
+              0.119,
+              -0.668,
+              0.168,
+              -0.43
+            ],
+            "height_range": [
+              -0.269,
+              0.337
+            ],
+            "label": "Obstacle (0.61m)"
+          },
+          {
+            "id": "furniture_3_5",
+            "name": "Furnishing Block (furniture_3_5)",
+            "type": "obstacle",
+            "bounds": [
+              0.063,
+              0.679,
+              0.168,
+              0.782
+            ],
+            "height_range": [
+              -0.267,
+              0.344
+            ],
+            "label": "Obstacle (0.61m)"
+          },
+          {
+            "id": "furniture_4_0",
+            "name": "Furnishing Block (furniture_4_0)",
+            "type": "obstacle",
+            "bounds": [
+              0.169,
+              -0.668,
+              0.337,
+              -0.427
+            ],
+            "height_range": [
+              -0.269,
+              0.365
+            ],
+            "label": "Obstacle (0.63m)"
+          },
+          {
+            "id": "furniture_4_3",
+            "name": "Furnishing Block (furniture_4_3)",
+            "type": "obstacle",
+            "bounds": [
+              0.207,
+              0.057,
+              0.338,
+              0.298
+            ],
+            "height_range": [
+              -0.267,
+              0.333
+            ],
+            "label": "Obstacle (0.60m)"
+          },
+          {
+            "id": "furniture_4_5",
+            "name": "Furnishing Block (furniture_4_5)",
+            "type": "obstacle",
+            "bounds": [
+              0.169,
+              0.674,
+              0.337,
+              0.763
+            ],
+            "height_range": [
+              -0.267,
+              0.354
+            ],
+            "label": "Obstacle (0.62m)"
+          },
+          {
+            "id": "furniture_5_0",
+            "name": "Furnishing Block (furniture_5_0)",
+            "type": "obstacle",
+            "bounds": [
+              0.34,
+              -0.667,
+              0.507,
+              -0.493
+            ],
+            "height_range": [
+              -0.267,
+              0.362
+            ],
+            "label": "Obstacle (0.63m)"
+          },
+          {
+            "id": "furniture_5_2",
+            "name": "Furnishing Block (furniture_5_2)",
+            "type": "obstacle",
+            "bounds": [
+              0.346,
+              -0.07,
+              0.507,
+              0.057
+            ],
+            "height_range": [
+              -0.267,
+              0.373
+            ],
+            "label": "Obstacle (0.64m)"
+          },
+          {
+            "id": "furniture_5_3",
+            "name": "Furnishing Block (furniture_5_3)",
+            "type": "obstacle",
+            "bounds": [
+              0.338,
+              0.057,
+              0.507,
+              0.298
+            ],
+            "height_range": [
+              -0.269,
+              0.371
+            ],
+            "label": "Obstacle (0.64m)"
+          },
+          {
+            "id": "furniture_5_4",
+            "name": "Furnishing Block (furniture_5_4)",
+            "type": "obstacle",
+            "bounds": [
+              0.343,
+              0.299,
+              0.507,
+              0.538
+            ],
+            "height_range": [
+              -0.259,
+              0.367
+            ],
+            "label": "Obstacle (0.63m)"
+          },
+          {
+            "id": "furniture_5_5",
+            "name": "Furnishing Block (furniture_5_5)",
+            "type": "obstacle",
+            "bounds": [
+              0.338,
+              0.546,
+              0.507,
+              0.754
+            ],
+            "height_range": [
+              -0.268,
+              0.371
+            ],
+            "label": "Obstacle (0.64m)"
+          }
+        ],
+        "camera_trajectory": [
+          {
+            "index": 0,
+            "position": [
+              -0.0366,
+              0.0012,
+              0.6537
+            ],
+            "forward": [
+              0.0006,
+              -0.1092,
+              -0.994
+            ],
+            "timestamp_sec": 8.42,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_000_f00252_08.42s.png",
+            "filename": "frame_000_f00252_08.42s.png"
+          },
+          {
+            "index": 1,
+            "position": [
+              -0.0369,
+              0.0012,
+              0.6545
+            ],
+            "forward": [
+              0.0022,
+              -0.1098,
+              -0.994
+            ],
+            "timestamp_sec": 9.02,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_001_f00270_09.02s.png",
+            "filename": "frame_001_f00270_09.02s.png"
+          },
+          {
+            "index": 2,
+            "position": [
+              -0.0498,
+              -0.0007,
+              0.6375
+            ],
+            "forward": [
+              0.046,
+              -0.1506,
+              -0.9875
+            ],
+            "timestamp_sec": 12.03,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_002_f00360_12.03s.png",
+            "filename": "frame_002_f00360_12.03s.png"
+          },
+          {
+            "index": 3,
+            "position": [
+              -0.0152,
+              0.0,
+              0.5984
+            ],
+            "forward": [
+              -0.0534,
+              -0.1582,
+              -0.986
+            ],
+            "timestamp_sec": 12.63,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_003_f00378_12.63s.png",
+            "filename": "frame_003_f00378_12.63s.png"
+          },
+          {
+            "index": 4,
+            "position": [
+              -0.016,
+              -0.0053,
+              0.4693
+            ],
+            "forward": [
+              -0.355,
+              -0.2274,
+              -0.9068
+            ],
+            "timestamp_sec": 13.83,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_004_f00414_13.83s.png",
+            "filename": "frame_004_f00414_13.83s.png"
+          },
+          {
+            "index": 5,
+            "position": [
+              0.0085,
+              -0.006,
+              0.4022
+            ],
+            "forward": [
+              -0.5583,
+              -0.2716,
+              -0.7839
+            ],
+            "timestamp_sec": 14.43,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_005_f00432_14.43s.png",
+            "filename": "frame_005_f00432_14.43s.png"
+          },
+          {
+            "index": 6,
+            "position": [
+              0.0179,
+              -0.0013,
+              0.3559
+            ],
+            "forward": [
+              -0.6276,
+              -0.2945,
+              -0.7207
+            ],
+            "timestamp_sec": 15.04,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_006_f00450_15.04s.png",
+            "filename": "frame_006_f00450_15.04s.png"
+          },
+          {
+            "index": 7,
+            "position": [
+              0.0196,
+              0.002,
+              0.3559
+            ],
+            "forward": [
+              -0.5913,
+              -0.3023,
+              -0.7476
+            ],
+            "timestamp_sec": 15.17,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_007_f00454_15.17s_bridge.png",
+            "filename": "frame_007_f00454_15.17s_bridge.png"
+          },
+          {
+            "index": 8,
+            "position": [
+              0.0318,
+              -0.0012,
+              0.4112
+            ],
+            "forward": [
+              -0.9441,
+              -0.3252,
+              0.0535
+            ],
+            "timestamp_sec": 16.24,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_008_f00486_16.24s.png",
+            "filename": "frame_008_f00486_16.24s.png"
+          },
+          {
+            "index": 9,
+            "position": [
+              0.0342,
+              0.0021,
+              0.4665
+            ],
+            "forward": [
+              -0.9291,
+              -0.3553,
+              0.1028
+            ],
+            "timestamp_sec": 16.84,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_009_f00504_16.84s.png",
+            "filename": "frame_009_f00504_16.84s.png"
+          },
+          {
+            "index": 10,
+            "position": [
+              0.0788,
+              0.0086,
+              0.5103
+            ],
+            "forward": [
+              -0.9668,
+              -0.254,
+              0.0274
+            ],
+            "timestamp_sec": 18.64,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_010_f00558_18.64s.png",
+            "filename": "frame_010_f00558_18.64s.png"
+          },
+          {
+            "index": 11,
+            "position": [
+              0.142,
+              0.0078,
+              0.52
+            ],
+            "forward": [
+              -0.9621,
+              -0.269,
+              -0.0435
+            ],
+            "timestamp_sec": 19.85,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_011_f00594_19.85s.png",
+            "filename": "frame_011_f00594_19.85s.png"
+          },
+          {
+            "index": 12,
+            "position": [
+              0.2377,
+              0.0169,
+              0.4991
+            ],
+            "forward": [
+              -0.997,
+              -0.0706,
+              -0.0311
+            ],
+            "timestamp_sec": 22.25,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_012_f00666_22.25s.png",
+            "filename": "frame_012_f00666_22.25s.png"
+          },
+          {
+            "index": 13,
+            "position": [
+              0.2674,
+              0.0197,
+              0.5222
+            ],
+            "forward": [
+              -0.9892,
+              -0.1449,
+              -0.0203
+            ],
+            "timestamp_sec": 25.26,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_013_f00756_25.26s.png",
+            "filename": "frame_013_f00756_25.26s.png"
+          },
+          {
+            "index": 14,
+            "position": [
+              0.2867,
+              0.0217,
+              0.5227
+            ],
+            "forward": [
+              -0.9808,
+              -0.1868,
+              0.0553
+            ],
+            "timestamp_sec": 27.66,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_014_f00828_27.66s.png",
+            "filename": "frame_014_f00828_27.66s.png"
+          },
+          {
+            "index": 15,
+            "position": [
+              0.3181,
+              0.0123,
+              0.539
+            ],
+            "forward": [
+              -0.9783,
+              -0.2063,
+              -0.0177
+            ],
+            "timestamp_sec": 30.07,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_015_f00900_30.07s.png",
+            "filename": "frame_015_f00900_30.07s.png"
+          },
+          {
+            "index": 16,
+            "position": [
+              0.3132,
+              0.0136,
+              0.5358
+            ],
+            "forward": [
+              -0.9776,
+              -0.2104,
+              0.0028
+            ],
+            "timestamp_sec": 31.87,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_016_f00954_31.87s.png",
+            "filename": "frame_016_f00954_31.87s.png"
+          },
+          {
+            "index": 17,
+            "position": [
+              0.3018,
+              0.0112,
+              0.5133
+            ],
+            "forward": [
+              -0.9787,
+              -0.2012,
+              -0.0405
+            ],
+            "timestamp_sec": 33.08,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_017_f00990_33.08s.png",
+            "filename": "frame_017_f00990_33.08s.png"
+          },
+          {
+            "index": 18,
+            "position": [
+              0.2021,
+              0.0363,
+              0.4981
+            ],
+            "forward": [
+              -0.9387,
+              -0.266,
+              -0.2192
+            ],
+            "timestamp_sec": 33.68,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_018_f01008_33.68s.png",
+            "filename": "frame_018_f01008_33.68s.png"
+          },
+          {
+            "index": 19,
+            "position": [
+              0.1807,
+              0.0382,
+              0.4408
+            ],
+            "forward": [
+              -0.9361,
+              -0.2077,
+              -0.2839
+            ],
+            "timestamp_sec": 36.08,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_019_f01080_36.08s.png",
+            "filename": "frame_019_f01080_36.08s.png"
+          },
+          {
+            "index": 20,
+            "position": [
+              0.1871,
+              0.0385,
+              0.416
+            ],
+            "forward": [
+              -0.9593,
+              -0.1249,
+              -0.2533
+            ],
+            "timestamp_sec": 36.69,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_020_f01098_36.69s.png",
+            "filename": "frame_020_f01098_36.69s.png"
+          },
+          {
+            "index": 21,
+            "position": [
+              0.186,
+              0.0118,
+              0.4013
+            ],
+            "forward": [
+              -0.9499,
+              -0.1183,
+              -0.2894
+            ],
+            "timestamp_sec": 37.29,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_021_f01116_37.29s.png",
+            "filename": "frame_021_f01116_37.29s.png"
+          },
+          {
+            "index": 22,
+            "position": [
+              0.0985,
+              0.008,
+              0.3947
+            ],
+            "forward": [
+              -0.9175,
+              -0.1259,
+              -0.3772
+            ],
+            "timestamp_sec": 39.69,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_022_f01188_39.69s.png",
+            "filename": "frame_022_f01188_39.69s.png"
+          },
+          {
+            "index": 23,
+            "position": [
+              0.0941,
+              -0.0021,
+              0.323
+            ],
+            "forward": [
+              -0.9202,
+              -0.1588,
+              -0.3578
+            ],
+            "timestamp_sec": 43.3,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_023_f01296_43.30s.png",
+            "filename": "frame_023_f01296_43.30s.png"
+          },
+          {
+            "index": 24,
+            "position": [
+              0.1271,
+              0.0114,
+              0.3239
+            ],
+            "forward": [
+              -0.8931,
+              -0.0961,
+              -0.4396
+            ],
+            "timestamp_sec": 46.31,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_024_f01386_46.31s.png",
+            "filename": "frame_024_f01386_46.31s.png"
+          },
+          {
+            "index": 25,
+            "position": [
+              0.1282,
+              0.0032,
+              0.3242
+            ],
+            "forward": [
+              -0.8831,
+              -0.1625,
+              -0.4401
+            ],
+            "timestamp_sec": 47.51,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_025_f01422_47.51s.png",
+            "filename": "frame_025_f01422_47.51s.png"
+          },
+          {
+            "index": 26,
+            "position": [
+              0.1287,
+              0.0049,
+              0.3328
+            ],
+            "forward": [
+              -0.8392,
+              -0.1872,
+              -0.5106
+            ],
+            "timestamp_sec": 48.11,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_026_f01440_48.11s.png",
+            "filename": "frame_026_f01440_48.11s.png"
+          },
+          {
+            "index": 27,
+            "position": [
+              0.0945,
+              0.0199,
+              0.3154
+            ],
+            "forward": [
+              -0.792,
+              -0.2392,
+              -0.5618
+            ],
+            "timestamp_sec": 49.32,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_027_f01476_49.32s.png",
+            "filename": "frame_027_f01476_49.32s.png"
+          },
+          {
+            "index": 28,
+            "position": [
+              0.0637,
+              0.0161,
+              0.2273
+            ],
+            "forward": [
+              -0.8863,
+              -0.253,
+              -0.388
+            ],
+            "timestamp_sec": 51.12,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_028_f01530_51.12s.png",
+            "filename": "frame_028_f01530_51.12s.png"
+          },
+          {
+            "index": 29,
+            "position": [
+              0.0442,
+              0.0065,
+              0.1274
+            ],
+            "forward": [
+              -0.8756,
+              -0.2709,
+              -0.3998
+            ],
+            "timestamp_sec": 51.72,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_029_f01548_51.72s.png",
+            "filename": "frame_029_f01548_51.72s.png"
+          },
+          {
+            "index": 30,
+            "position": [
+              0.0626,
+              -0.0057,
+              0.0531
+            ],
+            "forward": [
+              -0.8677,
+              -0.2605,
+              -0.4233
+            ],
+            "timestamp_sec": 52.32,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_030_f01566_52.32s.png",
+            "filename": "frame_030_f01566_52.32s.png"
+          },
+          {
+            "index": 31,
+            "position": [
+              0.0933,
+              -0.0055,
+              -0.0179
+            ],
+            "forward": [
+              -0.8798,
+              -0.2842,
+              -0.3811
+            ],
+            "timestamp_sec": 52.92,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_031_f01584_52.92s.png",
+            "filename": "frame_031_f01584_52.92s.png"
+          },
+          {
+            "index": 32,
+            "position": [
+              0.1155,
+              -0.0061,
+              -0.0983
+            ],
+            "forward": [
+              -0.8476,
+              -0.3464,
+              -0.4019
+            ],
+            "timestamp_sec": 53.53,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_032_f01602_53.53s.png",
+            "filename": "frame_032_f01602_53.53s.png"
+          },
+          {
+            "index": 33,
+            "position": [
+              0.1859,
+              -0.0178,
+              -0.1456
+            ],
+            "forward": [
+              -0.8849,
+              -0.3454,
+              -0.3125
+            ],
+            "timestamp_sec": 54.13,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_033_f01620_54.13s.png",
+            "filename": "frame_033_f01620_54.13s.png"
+          },
+          {
+            "index": 34,
+            "position": [
+              0.2259,
+              -0.0116,
+              -0.1589
+            ],
+            "forward": [
+              -0.9436,
+              -0.2709,
+              -0.1902
+            ],
+            "timestamp_sec": 54.73,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_034_f01638_54.73s.png",
+            "filename": "frame_034_f01638_54.73s.png"
+          },
+          {
+            "index": 35,
+            "position": [
+              0.2906,
+              -0.0097,
+              -0.1637
+            ],
+            "forward": [
+              -0.9534,
+              -0.2013,
+              -0.2247
+            ],
+            "timestamp_sec": 55.33,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_035_f01656_55.33s.png",
+            "filename": "frame_035_f01656_55.33s.png"
+          },
+          {
+            "index": 36,
+            "position": [
+              0.3712,
+              0.0148,
+              -0.1826
+            ],
+            "forward": [
+              -0.9285,
+              -0.1935,
+              -0.3169
+            ],
+            "timestamp_sec": 58.94,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_036_f01764_58.94s.png",
+            "filename": "frame_036_f01764_58.94s.png"
+          },
+          {
+            "index": 37,
+            "position": [
+              0.3732,
+              0.0147,
+              -0.1741
+            ],
+            "forward": [
+              -0.9194,
+              -0.1765,
+              -0.3514
+            ],
+            "timestamp_sec": 60.74,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_037_f01818_60.74s.png",
+            "filename": "frame_037_f01818_60.74s.png"
+          },
+          {
+            "index": 38,
+            "position": [
+              0.3739,
+              0.0137,
+              -0.1683
+            ],
+            "forward": [
+              -0.9333,
+              -0.1567,
+              -0.3231
+            ],
+            "timestamp_sec": 61.95,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_038_f01854_61.95s.png",
+            "filename": "frame_038_f01854_61.95s.png"
+          },
+          {
+            "index": 39,
+            "position": [
+              0.3534,
+              0.0138,
+              -0.217
+            ],
+            "forward": [
+              -0.9424,
+              -0.1342,
+              -0.3064
+            ],
+            "timestamp_sec": 64.95,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_039_f01944_64.95s.png",
+            "filename": "frame_039_f01944_64.95s.png"
+          },
+          {
+            "index": 40,
+            "position": [
+              0.3576,
+              0.0109,
+              -0.2989
+            ],
+            "forward": [
+              -0.9431,
+              -0.207,
+              -0.2602
+            ],
+            "timestamp_sec": 66.16,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_040_f01980_66.16s.png",
+            "filename": "frame_040_f01980_66.16s.png"
+          },
+          {
+            "index": 41,
+            "position": [
+              0.3596,
+              0.01,
+              -0.3307
+            ],
+            "forward": [
+              -0.9502,
+              -0.1543,
+              -0.2708
+            ],
+            "timestamp_sec": 66.76,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_041_f01998_66.76s.png",
+            "filename": "frame_041_f01998_66.76s.png"
+          },
+          {
+            "index": 42,
+            "position": [
+              0.4318,
+              -0.0093,
+              -0.354
+            ],
+            "forward": [
+              -0.9537,
+              -0.0513,
+              -0.2963
+            ],
+            "timestamp_sec": 69.16,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_042_f02070_69.16s.png",
+            "filename": "frame_042_f02070_69.16s.png"
+          },
+          {
+            "index": 43,
+            "position": [
+              0.4304,
+              -0.0154,
+              -0.3332
+            ],
+            "forward": [
+              -0.9673,
+              -0.0787,
+              -0.2409
+            ],
+            "timestamp_sec": 71.57,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_043_f02142_71.57s.png",
+            "filename": "frame_043_f02142_71.57s.png"
+          },
+          {
+            "index": 44,
+            "position": [
+              0.4237,
+              -0.0106,
+              -0.3311
+            ],
+            "forward": [
+              -0.9726,
+              -0.0789,
+              -0.2187
+            ],
+            "timestamp_sec": 73.97,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_044_f02214_73.97s.png",
+            "filename": "frame_044_f02214_73.97s.png"
+          },
+          {
+            "index": 45,
+            "position": [
+              0.4013,
+              -0.0115,
+              -0.3367
+            ],
+            "forward": [
+              -0.965,
+              -0.1033,
+              -0.2412
+            ],
+            "timestamp_sec": 74.58,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_045_f02232_74.58s.png",
+            "filename": "frame_045_f02232_74.58s.png"
+          },
+          {
+            "index": 46,
+            "position": [
+              0.3428,
+              -0.0013,
+              -0.31
+            ],
+            "forward": [
+              -0.8035,
+              -0.1442,
+              -0.5775
+            ],
+            "timestamp_sec": 75.18,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_046_f02250_75.18s.png",
+            "filename": "frame_046_f02250_75.18s.png"
+          },
+          {
+            "index": 47,
+            "position": [
+              0.2987,
+              0.0046,
+              -0.2824
+            ],
+            "forward": [
+              -0.6803,
+              -0.1458,
+              -0.7183
+            ],
+            "timestamp_sec": 75.78,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_047_f02268_75.78s.png",
+            "filename": "frame_047_f02268_75.78s.png"
+          },
+          {
+            "index": 48,
+            "position": [
+              0.005,
+              -0.0274,
+              -0.3679
+            ],
+            "forward": [
+              0.7723,
+              -0.0876,
+              -0.6291
+            ],
+            "timestamp_sec": 79.25,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_048_f02372_79.25s_bridge.png",
+            "filename": "frame_048_f02372_79.25s_bridge.png"
+          },
+          {
+            "index": 49,
+            "position": [
+              -0.0011,
+              -0.0282,
+              -0.3698
+            ],
+            "forward": [
+              0.7935,
+              -0.0951,
+              -0.6011
+            ],
+            "timestamp_sec": 79.39,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_049_f02376_79.39s.png",
+            "filename": "frame_049_f02376_79.39s.png"
+          },
+          {
+            "index": 50,
+            "position": [
+              -0.0728,
+              -0.0291,
+              -0.429
+            ],
+            "forward": [
+              0.9647,
+              -0.0929,
+              -0.2466
+            ],
+            "timestamp_sec": 80.59,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_050_f02412_80.59s.png",
+            "filename": "frame_050_f02412_80.59s.png"
+          },
+          {
+            "index": 51,
+            "position": [
+              -0.0961,
+              -0.0298,
+              -0.4073
+            ],
+            "forward": [
+              0.9869,
+              -0.1016,
+              -0.1252
+            ],
+            "timestamp_sec": 81.19,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_051_f02430_81.19s.png",
+            "filename": "frame_051_f02430_81.19s.png"
+          },
+          {
+            "index": 52,
+            "position": [
+              -0.1219,
+              -0.0234,
+              -0.3832
+            ],
+            "forward": [
+              0.988,
+              -0.0302,
+              -0.1515
+            ],
+            "timestamp_sec": 82.39,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_052_f02466_82.39s.png",
+            "filename": "frame_052_f02466_82.39s.png"
+          },
+          {
+            "index": 53,
+            "position": [
+              -0.2199,
+              -0.0126,
+              -0.3592
+            ],
+            "forward": [
+              0.9974,
+              -0.0025,
+              -0.0723
+            ],
+            "timestamp_sec": 83.6,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_053_f02502_83.60s.png",
+            "filename": "frame_053_f02502_83.60s.png"
+          },
+          {
+            "index": 54,
+            "position": [
+              -0.3876,
+              -0.0612,
+              -0.3518
+            ],
+            "forward": [
+              0.9803,
+              0.0305,
+              -0.195
+            ],
+            "timestamp_sec": 86.6,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_054_f02592_86.60s.png",
+            "filename": "frame_054_f02592_86.60s.png"
+          },
+          {
+            "index": 55,
+            "position": [
+              -0.3905,
+              -0.0641,
+              -0.3688
+            ],
+            "forward": [
+              0.9822,
+              0.0672,
+              -0.1756
+            ],
+            "timestamp_sec": 89.01,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_055_f02664_89.01s.png",
+            "filename": "frame_055_f02664_89.01s.png"
+          },
+          {
+            "index": 56,
+            "position": [
+              -0.3955,
+              -0.0608,
+              -0.3614
+            ],
+            "forward": [
+              0.9834,
+              0.0498,
+              -0.1744
+            ],
+            "timestamp_sec": 90.81,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_056_f02718_90.81s.png",
+            "filename": "frame_056_f02718_90.81s.png"
+          },
+          {
+            "index": 57,
+            "position": [
+              -0.3878,
+              -0.0408,
+              -0.3576
+            ],
+            "forward": [
+              0.9789,
+              0.0248,
+              -0.2028
+            ],
+            "timestamp_sec": 94.42,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_057_f02826_94.42s.png",
+            "filename": "frame_057_f02826_94.42s.png"
+          },
+          {
+            "index": 58,
+            "position": [
+              -0.3796,
+              -0.0467,
+              -0.3355
+            ],
+            "forward": [
+              0.9802,
+              0.0305,
+              -0.1955
+            ],
+            "timestamp_sec": 96.23,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_058_f02880_96.23s.png",
+            "filename": "frame_058_f02880_96.23s.png"
+          },
+          {
+            "index": 59,
+            "position": [
+              -0.389,
+              -0.0508,
+              -0.2887
+            ],
+            "forward": [
+              0.9977,
+              0.0396,
+              -0.0547
+            ],
+            "timestamp_sec": 97.43,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_059_f02916_97.43s.png",
+            "filename": "frame_059_f02916_97.43s.png"
+          },
+          {
+            "index": 60,
+            "position": [
+              -0.4071,
+              -0.0609,
+              -0.2675
+            ],
+            "forward": [
+              0.9996,
+              0.0146,
+              0.0227
+            ],
+            "timestamp_sec": 98.03,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_060_f02934_98.03s.png",
+            "filename": "frame_060_f02934_98.03s.png"
+          },
+          {
+            "index": 61,
+            "position": [
+              -0.3976,
+              -0.0692,
+              -0.2547
+            ],
+            "forward": [
+              0.9909,
+              -0.0102,
+              0.1342
+            ],
+            "timestamp_sec": 98.63,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_061_f02952_98.63s.png",
+            "filename": "frame_061_f02952_98.63s.png"
+          },
+          {
+            "index": 62,
+            "position": [
+              -0.4028,
+              -0.0614,
+              -0.258
+            ],
+            "forward": [
+              0.9815,
+              -0.0405,
+              0.1872
+            ],
+            "timestamp_sec": 101.04,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_062_f03024_101.04s.png",
+            "filename": "frame_062_f03024_101.04s.png"
+          },
+          {
+            "index": 63,
+            "position": [
+              -0.4049,
+              -0.032,
+              -0.2534
+            ],
+            "forward": [
+              0.9919,
+              -0.0916,
+              0.0885
+            ],
+            "timestamp_sec": 104.04,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_063_f03114_104.04s.png",
+            "filename": "frame_063_f03114_104.04s.png"
+          },
+          {
+            "index": 64,
+            "position": [
+              -0.4073,
+              -0.0241,
+              -0.2305
+            ],
+            "forward": [
+              0.9888,
+              -0.0487,
+              0.1412
+            ],
+            "timestamp_sec": 106.45,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_064_f03186_106.45s.png",
+            "filename": "frame_064_f03186_106.45s.png"
+          },
+          {
+            "index": 65,
+            "position": [
+              -0.4037,
+              -0.0361,
+              -0.2056
+            ],
+            "forward": [
+              0.9698,
+              -0.0571,
+              0.2369
+            ],
+            "timestamp_sec": 107.05,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_065_f03204_107.05s.png",
+            "filename": "frame_065_f03204_107.05s.png"
+          },
+          {
+            "index": 66,
+            "position": [
+              -0.3817,
+              -0.0421,
+              -0.0793
+            ],
+            "forward": [
+              0.9383,
+              -0.0753,
+              0.3374
+            ],
+            "timestamp_sec": 108.25,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_066_f03240_108.25s.png",
+            "filename": "frame_066_f03240_108.25s.png"
+          },
+          {
+            "index": 67,
+            "position": [
+              -0.4411,
+              -0.0434,
+              0.0705
+            ],
+            "forward": [
+              0.9888,
+              -0.0602,
+              0.1365
+            ],
+            "timestamp_sec": 111.26,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_067_f03330_111.26s.png",
+            "filename": "frame_067_f03330_111.26s.png"
+          },
+          {
+            "index": 68,
+            "position": [
+              -0.4396,
+              -0.0441,
+              0.0774
+            ],
+            "forward": [
+              0.9819,
+              -0.0539,
+              0.1816
+            ],
+            "timestamp_sec": 114.87,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_068_f03438_114.87s.png",
+            "filename": "frame_068_f03438_114.87s.png"
+          },
+          {
+            "index": 69,
+            "position": [
+              -0.4367,
+              -0.0383,
+              0.0749
+            ],
+            "forward": [
+              0.9768,
+              -0.0645,
+              0.2041
+            ],
+            "timestamp_sec": 117.28,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_069_f03510_117.28s.png",
+            "filename": "frame_069_f03510_117.28s.png"
+          },
+          {
+            "index": 70,
+            "position": [
+              -0.4328,
+              -0.0415,
+              0.0898
+            ],
+            "forward": [
+              0.9815,
+              -0.0668,
+              0.1792
+            ],
+            "timestamp_sec": 119.68,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_070_f03582_119.68s.png",
+            "filename": "frame_070_f03582_119.68s.png"
+          },
+          {
+            "index": 71,
+            "position": [
+              -0.4359,
+              -0.0413,
+              0.1039
+            ],
+            "forward": [
+              0.9814,
+              -0.0776,
+              0.1755
+            ],
+            "timestamp_sec": 120.28,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_071_f03600_120.28s.png",
+            "filename": "frame_071_f03600_120.28s.png"
+          },
+          {
+            "index": 72,
+            "position": [
+              -0.3346,
+              -0.0601,
+              0.2398
+            ],
+            "forward": [
+              0.9349,
+              -0.072,
+              0.3477
+            ],
+            "timestamp_sec": 121.49,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_072_f03636_121.49s.png",
+            "filename": "frame_072_f03636_121.49s.png"
+          },
+          {
+            "index": 73,
+            "position": [
+              -0.4012,
+              -0.0523,
+              0.3438
+            ],
+            "forward": [
+              0.9652,
+              -0.0952,
+              0.2435
+            ],
+            "timestamp_sec": 125.09,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_073_f03744_125.09s.png",
+            "filename": "frame_073_f03744_125.09s.png"
+          },
+          {
+            "index": 74,
+            "position": [
+              -0.4017,
+              -0.0566,
+              0.3452
+            ],
+            "forward": [
+              0.9748,
+              -0.0979,
+              0.2005
+            ],
+            "timestamp_sec": 125.7,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_074_f03762_125.70s.png",
+            "filename": "frame_074_f03762_125.70s.png"
+          },
+          {
+            "index": 75,
+            "position": [
+              -0.3677,
+              -0.0566,
+              0.3564
+            ],
+            "forward": [
+              0.9664,
+              -0.0885,
+              0.2411
+            ],
+            "timestamp_sec": 126.3,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_075_f03780_126.30s.png",
+            "filename": "frame_075_f03780_126.30s.png"
+          },
+          {
+            "index": 76,
+            "position": [
+              -0.3713,
+              -0.0578,
+              0.3504
+            ],
+            "forward": [
+              0.9637,
+              -0.1018,
+              0.2469
+            ],
+            "timestamp_sec": 128.7,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_076_f03852_128.70s.png",
+            "filename": "frame_076_f03852_128.70s.png"
+          },
+          {
+            "index": 77,
+            "position": [
+              -0.3603,
+              -0.0556,
+              0.3574
+            ],
+            "forward": [
+              0.9734,
+              -0.1191,
+              0.1958
+            ],
+            "timestamp_sec": 132.31,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_077_f03960_132.31s.png",
+            "filename": "frame_077_f03960_132.31s.png"
+          },
+          {
+            "index": 78,
+            "position": [
+              -0.3623,
+              -0.0367,
+              0.3549
+            ],
+            "forward": [
+              0.9811,
+              -0.1188,
+              0.153
+            ],
+            "timestamp_sec": 134.12,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_078_f04014_134.12s.png",
+            "filename": "frame_078_f04014_134.12s.png"
+          },
+          {
+            "index": 79,
+            "position": [
+              -0.3452,
+              -0.0357,
+              0.338
+            ],
+            "forward": [
+              0.9169,
+              -0.0765,
+              0.3917
+            ],
+            "timestamp_sec": 134.72,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_079_f04032_134.72s.png",
+            "filename": "frame_079_f04032_134.72s.png"
+          },
+          {
+            "index": 80,
+            "position": [
+              -0.2946,
+              -0.0336,
+              0.2812
+            ],
+            "forward": [
+              0.7189,
+              -0.0687,
+              0.6917
+            ],
+            "timestamp_sec": 135.32,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_080_f04050_135.32s.png",
+            "filename": "frame_080_f04050_135.32s.png"
+          },
+          {
+            "index": 81,
+            "position": [
+              -0.09,
+              -0.0129,
+              -0.0178
+            ],
+            "forward": [
+              0.2099,
+              -0.2012,
+              0.9568
+            ],
+            "timestamp_sec": 137.72,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_081_f04122_137.72s.png",
+            "filename": "frame_081_f04122_137.72s.png"
+          },
+          {
+            "index": 82,
+            "position": [
+              -0.0537,
+              -0.0148,
+              -0.2549
+            ],
+            "forward": [
+              0.0865,
+              -0.1969,
+              0.9766
+            ],
+            "timestamp_sec": 140.73,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_082_f04212_140.73s.png",
+            "filename": "frame_082_f04212_140.73s.png"
+          },
+          {
+            "index": 83,
+            "position": [
+              -0.0195,
+              -0.0037,
+              -0.4776
+            ],
+            "forward": [
+              0.0641,
+              -0.1813,
+              0.9813
+            ],
+            "timestamp_sec": 143.14,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_083_f04284_143.14s.png",
+            "filename": "frame_083_f04284_143.14s.png"
+          },
+          {
+            "index": 84,
+            "position": [
+              -0.027,
+              0.0137,
+              -0.6353
+            ],
+            "forward": [
+              0.0525,
+              -0.1305,
+              0.9901
+            ],
+            "timestamp_sec": 146.75,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_084_f04392_146.75s.png",
+            "filename": "frame_084_f04392_146.75s.png"
+          },
+          {
+            "index": 85,
+            "position": [
+              -0.0286,
+              0.0158,
+              -0.6367
+            ],
+            "forward": [
+              0.0595,
+              -0.1427,
+              0.988
+            ],
+            "timestamp_sec": 147.35,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_085_f04410_147.35s.png",
+            "filename": "frame_085_f04410_147.35s.png"
+          },
+          {
+            "index": 86,
+            "position": [
+              -0.0283,
+              0.0128,
+              -0.6276
+            ],
+            "forward": [
+              0.0504,
+              -0.13,
+              0.9902
+            ],
+            "timestamp_sec": 148.55,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_086_f04446_148.55s.png",
+            "filename": "frame_086_f04446_148.55s.png"
+          },
+          {
+            "index": 87,
+            "position": [
+              -0.0269,
+              -0.0048,
+              -0.665
+            ],
+            "forward": [
+              0.0512,
+              -0.1186,
+              0.9916
+            ],
+            "timestamp_sec": 148.98,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_087_f04459_148.98s.png",
+            "filename": "frame_087_f04459_148.98s.png"
+          }
+        ],
+        "route_validation": {
+          "total_waypoints": 88,
+          "path_length_m": 5.268,
+          "floor_continuity_ratio": 1.0,
+          "obstacle_clearance_ratio": 0.8295,
+          "max_step_height_m": 0.0486,
+          "elevation_variance_m": 0.0272,
+          "is_single_level": true,
+          "floor_gaps_detected": 0,
+          "wall_penetrations_detected": 0,
+          "eligibility_status": "WALKTHROUGH_READY",
+          "actionable_notes": [
+            "Continuous floor evidence verified along trajectory.",
+            "Safe obstacle clearance verified.",
+            "Single-level elevation confirmed; first-person free-roam enabled."
+          ]
+        },
+        "controls_guide": {
+          "W": "Forward translation",
+          "S": "Backward translation",
+          "A": "Left translation",
+          "D": "Right translation",
+          "U": "Elevate vertically upward",
+          "P": "Lower vertically downward",
+          "Shift": "Sprint (1.9x speed)",
+          "Esc": "Exit walkthrough to orbit inspection",
+          "Mouse": "Look / aim (pitch and yaw)"
+        }
+      },
+      "walkthrough_ready": true
+    },
+    {
+      "id": "b314_selective_fusion",
+      "scene_name": "b314_selective_fusion",
+      "display_name": "HOSTEL ROOM B-314 \u2014 SELECTIVE FUSION",
+      "subtitle": "88 Frames | Selective Conflict-Masked TSDF | 90.76% Photo Cov | 254,304 Tris",
+      "category": "Indoor Architecture",
+      "acceptance_status": "QA_FAILED",
+      "acceptance_label": "QA_FAILED \u2014 SELECTIVE FUSION (HANDOFF SLIT)",
+      "description": "Selective-fusion rebuild reusing prev_tsdf_b314_191043 cached frames, poses, and depths with pixel-level conflict masking (318,300 conflicting px masked). 254,304 triangles, 90.76% photographic coverage, 48.03 MB GLB.",
+      "vertex_count": 135169,
+      "triangle_count": 254304,
+      "default_representation": "gltf_glb",
+      "representations": {
+        "gltf_glb": {
+          "type": "glb",
+          "label": "Textured TSDF GLB (48.03 MB)",
+          "glb_url": "/outputs/indoor/b314_selective_fusion/room_photographic_model.glb",
+          "file_size_bytes": 50358408,
+          "sha256": "a45b2cdfccd8f77a6bdb101633c1ff4c95774121db2c8c726bcd444cea43ccc3",
+          "available": true
+        },
+        "textured_obj": {
+          "type": "obj",
+          "label": "Wavefront OBJ + MTL",
+          "obj_url": "/outputs/indoor/b314_selective_fusion/room_photographic_model_canonical.obj",
+          "mtl_url": "/outputs/indoor/b314_selective_fusion/room_photographic_model_canonical.mtl",
+          "file_size_bytes": 31750480,
+          "available": true
+        },
+        "photographic_ply": {
+          "type": "ply",
+          "label": "Photographic Vertex PLY",
+          "ply_url": "/outputs/indoor/b314_selective_fusion/room_photographic_model.ply",
+          "available": true
+        }
+      },
+      "initial_camera": {
+        "position": [
+          1.186,
+          0.744,
+          1.245
+        ],
+        "target": [
+          -0.002,
+          0.002,
+          0.057
+        ]
+      },
+      "reconstruction_run_id": "b314_selective_fusion",
+      "source_video_provenance": {
+        "path": "C:\\Users\\25beevdt025\\Downloads\\WhatsApp Video 2026-11-01 at 19.10.43.mp4",
+        "sha256": "de9ae93a43cb15eaa62339d159d920592439d827a587851c1ed45b5d42052454"
+      },
+      "navigation_metadata": {
+        "scene_id": "b314_selective_fusion",
+        "reconstructed_model_url": "/outputs/indoor/b314_selective_fusion/room_photographic_model.glb",
+        "bounds_xyz": [
+          -0.611,
+          -0.373,
+          -0.766,
+          0.606,
+          0.373,
+          0.884
+        ],
+        "floor_y": -0.315,
+        "ceiling_y": 0.885,
+        "room_height_m": 1.2,
+        "eye_height": 0.225,
+        "spawn_position": [
+          0.033,
+          0.225,
+          0.469
+        ],
+        "spawn_yaw_deg": -19.2,
+        "walkable_bounds_2d": [
+          -0.561,
+          -0.716,
+          0.556,
+          0.834
+        ],
+        "collision_obstacles": [
+          {
+            "id": "furniture_0_0",
+            "name": "Furnishing Block (furniture_0_0)",
+            "type": "obstacle",
+            "bounds": [
+              -0.511,
+              -0.666,
+              -0.346,
+              -0.476
+            ],
+            "height_range": [
+              -0.253,
+              0.328
+            ],
+            "label": "Obstacle (0.58m)"
+          },
+          {
+            "id": "furniture_0_4",
+            "name": "Furnishing Block (furniture_0_4)",
+            "type": "obstacle",
+            "bounds": [
+              -0.51,
+              0.476,
+              -0.346,
+              0.541
+            ],
+            "height_range": [
+              -0.254,
+              0.348
+            ],
+            "label": "Obstacle (0.60m)"
+          },
+          {
+            "id": "furniture_0_5",
+            "name": "Furnishing Block (furniture_0_5)",
+            "type": "obstacle",
+            "bounds": [
+              -0.51,
+              0.543,
+              -0.342,
+              0.775
+            ],
+            "height_range": [
+              -0.255,
+              0.355
+            ],
+            "label": "Obstacle (0.61m)"
+          },
+          {
+            "id": "furniture_1_0",
+            "name": "Furnishing Block (furniture_1_0)",
+            "type": "obstacle",
+            "bounds": [
+              -0.339,
+              -0.665,
+              -0.178,
+              -0.5
+            ],
+            "height_range": [
+              -0.197,
+              0.327
+            ],
+            "label": "Obstacle (0.52m)"
+          },
+          {
+            "id": "furniture_1_4",
+            "name": "Furnishing Block (furniture_1_4)",
+            "type": "obstacle",
+            "bounds": [
+              -0.338,
+              0.396,
+              -0.173,
+              0.54
+            ],
+            "height_range": [
+              -0.253,
+              0.333
+            ],
+            "label": "Obstacle (0.59m)"
+          },
+          {
+            "id": "furniture_1_5",
+            "name": "Furnishing Block (furniture_1_5)",
+            "type": "obstacle",
+            "bounds": [
+              -0.342,
+              0.544,
+              -0.173,
+              0.775
+            ],
+            "height_range": [
+              -0.253,
+              0.326
+            ],
+            "label": "Obstacle (0.58m)"
+          },
+          {
+            "id": "furniture_3_0",
+            "name": "Furnishing Block (furniture_3_0)",
+            "type": "obstacle",
+            "bounds": [
+              0.118,
+              -0.666,
+              0.166,
+              -0.428
+            ],
+            "height_range": [
+              -0.255,
+              0.334
+            ],
+            "label": "Obstacle (0.59m)"
+          },
+          {
+            "id": "furniture_3_5",
+            "name": "Furnishing Block (furniture_3_5)",
+            "type": "obstacle",
+            "bounds": [
+              0.062,
+              0.681,
+              0.167,
+              0.784
+            ],
+            "height_range": [
+              -0.253,
+              0.341
+            ],
+            "label": "Obstacle (0.59m)"
+          },
+          {
+            "id": "furniture_4_0",
+            "name": "Furnishing Block (furniture_4_0)",
+            "type": "obstacle",
+            "bounds": [
+              0.167,
+              -0.666,
+              0.335,
+              -0.425
+            ],
+            "height_range": [
+              -0.254,
+              0.363
+            ],
+            "label": "Obstacle (0.62m)"
+          },
+          {
+            "id": "furniture_4_3",
+            "name": "Furnishing Block (furniture_4_3)",
+            "type": "obstacle",
+            "bounds": [
+              0.206,
+              0.059,
+              0.336,
+              0.3
+            ],
+            "height_range": [
+              -0.253,
+              0.331
+            ],
+            "label": "Obstacle (0.58m)"
+          },
+          {
+            "id": "furniture_4_5",
+            "name": "Furnishing Block (furniture_4_5)",
+            "type": "obstacle",
+            "bounds": [
+              0.167,
+              0.676,
+              0.336,
+              0.765
+            ],
+            "height_range": [
+              -0.253,
+              0.351
+            ],
+            "label": "Obstacle (0.60m)"
+          },
+          {
+            "id": "furniture_5_0",
+            "name": "Furnishing Block (furniture_5_0)",
+            "type": "obstacle",
+            "bounds": [
+              0.338,
+              -0.665,
+              0.506,
+              -0.491
+            ],
+            "height_range": [
+              -0.253,
+              0.36
+            ],
+            "label": "Obstacle (0.61m)"
+          },
+          {
+            "id": "furniture_5_2",
+            "name": "Furnishing Block (furniture_5_2)",
+            "type": "obstacle",
+            "bounds": [
+              0.344,
+              -0.068,
+              0.506,
+              0.059
+            ],
+            "height_range": [
+              -0.253,
+              0.371
+            ],
+            "label": "Obstacle (0.62m)"
+          },
+          {
+            "id": "furniture_5_3",
+            "name": "Furnishing Block (furniture_5_3)",
+            "type": "obstacle",
+            "bounds": [
+              0.337,
+              0.059,
+              0.506,
+              0.3
+            ],
+            "height_range": [
+              -0.253,
+              0.369
+            ],
+            "label": "Obstacle (0.62m)"
+          },
+          {
+            "id": "furniture_5_4",
+            "name": "Furnishing Block (furniture_5_4)",
+            "type": "obstacle",
+            "bounds": [
+              0.342,
+              0.302,
+              0.506,
+              0.54
+            ],
+            "height_range": [
+              -0.253,
+              0.364
+            ],
+            "label": "Obstacle (0.62m)"
+          },
+          {
+            "id": "furniture_5_5",
+            "name": "Furnishing Block (furniture_5_5)",
+            "type": "obstacle",
+            "bounds": [
+              0.336,
+              0.548,
+              0.506,
+              0.756
+            ],
+            "height_range": [
+              -0.253,
+              0.369
+            ],
+            "label": "Obstacle (0.62m)"
+          }
+        ],
+        "camera_trajectory": [
+          {
+            "index": 0,
+            "position": [
+              -0.038,
+              -0.0013,
+              0.6557
+            ],
+            "forward": [
+              0.0006,
+              -0.1092,
+              -0.994
+            ],
+            "timestamp_sec": 8.42,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_000_f00252_08.42s.png",
+            "filename": "frame_000_f00252_08.42s.png"
+          },
+          {
+            "index": 1,
+            "position": [
+              -0.0383,
+              -0.0013,
+              0.6565
+            ],
+            "forward": [
+              0.0022,
+              -0.1098,
+              -0.994
+            ],
+            "timestamp_sec": 9.02,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_001_f00270_09.02s.png",
+            "filename": "frame_001_f00270_09.02s.png"
+          },
+          {
+            "index": 2,
+            "position": [
+              -0.0512,
+              -0.0031,
+              0.6395
+            ],
+            "forward": [
+              0.046,
+              -0.1506,
+              -0.9875
+            ],
+            "timestamp_sec": 12.03,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_002_f00360_12.03s.png",
+            "filename": "frame_002_f00360_12.03s.png"
+          },
+          {
+            "index": 3,
+            "position": [
+              -0.0166,
+              -0.0025,
+              0.6004
+            ],
+            "forward": [
+              -0.0534,
+              -0.1582,
+              -0.986
+            ],
+            "timestamp_sec": 12.63,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_003_f00378_12.63s.png",
+            "filename": "frame_003_f00378_12.63s.png"
+          },
+          {
+            "index": 4,
+            "position": [
+              -0.0174,
+              -0.0078,
+              0.4713
+            ],
+            "forward": [
+              -0.355,
+              -0.2274,
+              -0.9068
+            ],
+            "timestamp_sec": 13.83,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_004_f00414_13.83s.png",
+            "filename": "frame_004_f00414_13.83s.png"
+          },
+          {
+            "index": 5,
+            "position": [
+              0.0071,
+              -0.0084,
+              0.4042
+            ],
+            "forward": [
+              -0.5583,
+              -0.2716,
+              -0.7839
+            ],
+            "timestamp_sec": 14.43,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_005_f00432_14.43s.png",
+            "filename": "frame_005_f00432_14.43s.png"
+          },
+          {
+            "index": 6,
+            "position": [
+              0.0164,
+              -0.0038,
+              0.3579
+            ],
+            "forward": [
+              -0.6276,
+              -0.2945,
+              -0.7207
+            ],
+            "timestamp_sec": 15.04,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_006_f00450_15.04s.png",
+            "filename": "frame_006_f00450_15.04s.png"
+          },
+          {
+            "index": 7,
+            "position": [
+              0.0181,
+              -0.0005,
+              0.3579
+            ],
+            "forward": [
+              -0.5913,
+              -0.3023,
+              -0.7476
+            ],
+            "timestamp_sec": 15.17,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_007_f00454_15.17s_bridge.png",
+            "filename": "frame_007_f00454_15.17s_bridge.png"
+          },
+          {
+            "index": 8,
+            "position": [
+              0.0304,
+              -0.0037,
+              0.4133
+            ],
+            "forward": [
+              -0.9441,
+              -0.3252,
+              0.0535
+            ],
+            "timestamp_sec": 16.24,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_008_f00486_16.24s.png",
+            "filename": "frame_008_f00486_16.24s.png"
+          },
+          {
+            "index": 9,
+            "position": [
+              0.0328,
+              -0.0004,
+              0.4686
+            ],
+            "forward": [
+              -0.9291,
+              -0.3553,
+              0.1028
+            ],
+            "timestamp_sec": 16.84,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_009_f00504_16.84s.png",
+            "filename": "frame_009_f00504_16.84s.png"
+          },
+          {
+            "index": 10,
+            "position": [
+              0.0773,
+              0.0061,
+              0.5123
+            ],
+            "forward": [
+              -0.9668,
+              -0.254,
+              0.0274
+            ],
+            "timestamp_sec": 18.64,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_010_f00558_18.64s.png",
+            "filename": "frame_010_f00558_18.64s.png"
+          },
+          {
+            "index": 11,
+            "position": [
+              0.1406,
+              0.0053,
+              0.522
+            ],
+            "forward": [
+              -0.9621,
+              -0.269,
+              -0.0435
+            ],
+            "timestamp_sec": 19.85,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_011_f00594_19.85s.png",
+            "filename": "frame_011_f00594_19.85s.png"
+          },
+          {
+            "index": 12,
+            "position": [
+              0.2362,
+              0.0144,
+              0.5011
+            ],
+            "forward": [
+              -0.997,
+              -0.0706,
+              -0.0311
+            ],
+            "timestamp_sec": 22.25,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_012_f00666_22.25s.png",
+            "filename": "frame_012_f00666_22.25s.png"
+          },
+          {
+            "index": 13,
+            "position": [
+              0.266,
+              0.0172,
+              0.5242
+            ],
+            "forward": [
+              -0.9892,
+              -0.1449,
+              -0.0203
+            ],
+            "timestamp_sec": 25.26,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_013_f00756_25.26s.png",
+            "filename": "frame_013_f00756_25.26s.png"
+          },
+          {
+            "index": 14,
+            "position": [
+              0.2853,
+              0.0192,
+              0.5247
+            ],
+            "forward": [
+              -0.9808,
+              -0.1868,
+              0.0553
+            ],
+            "timestamp_sec": 27.66,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_014_f00828_27.66s.png",
+            "filename": "frame_014_f00828_27.66s.png"
+          },
+          {
+            "index": 15,
+            "position": [
+              0.3167,
+              0.0098,
+              0.541
+            ],
+            "forward": [
+              -0.9783,
+              -0.2063,
+              -0.0177
+            ],
+            "timestamp_sec": 30.07,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_015_f00900_30.07s.png",
+            "filename": "frame_015_f00900_30.07s.png"
+          },
+          {
+            "index": 16,
+            "position": [
+              0.3118,
+              0.0111,
+              0.5378
+            ],
+            "forward": [
+              -0.9776,
+              -0.2104,
+              0.0028
+            ],
+            "timestamp_sec": 31.87,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_016_f00954_31.87s.png",
+            "filename": "frame_016_f00954_31.87s.png"
+          },
+          {
+            "index": 17,
+            "position": [
+              0.3003,
+              0.0088,
+              0.5153
+            ],
+            "forward": [
+              -0.9787,
+              -0.2012,
+              -0.0405
+            ],
+            "timestamp_sec": 33.08,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_017_f00990_33.08s.png",
+            "filename": "frame_017_f00990_33.08s.png"
+          },
+          {
+            "index": 18,
+            "position": [
+              0.2007,
+              0.0338,
+              0.5001
+            ],
+            "forward": [
+              -0.9387,
+              -0.266,
+              -0.2192
+            ],
+            "timestamp_sec": 33.68,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_018_f01008_33.68s.png",
+            "filename": "frame_018_f01008_33.68s.png"
+          },
+          {
+            "index": 19,
+            "position": [
+              0.1793,
+              0.0357,
+              0.4428
+            ],
+            "forward": [
+              -0.9361,
+              -0.2077,
+              -0.2839
+            ],
+            "timestamp_sec": 36.08,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_019_f01080_36.08s.png",
+            "filename": "frame_019_f01080_36.08s.png"
+          },
+          {
+            "index": 20,
+            "position": [
+              0.1856,
+              0.036,
+              0.418
+            ],
+            "forward": [
+              -0.9593,
+              -0.1249,
+              -0.2533
+            ],
+            "timestamp_sec": 36.69,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_020_f01098_36.69s.png",
+            "filename": "frame_020_f01098_36.69s.png"
+          },
+          {
+            "index": 21,
+            "position": [
+              0.1845,
+              0.0093,
+              0.4033
+            ],
+            "forward": [
+              -0.9499,
+              -0.1183,
+              -0.2894
+            ],
+            "timestamp_sec": 37.29,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_021_f01116_37.29s.png",
+            "filename": "frame_021_f01116_37.29s.png"
+          },
+          {
+            "index": 22,
+            "position": [
+              0.0971,
+              0.0055,
+              0.3967
+            ],
+            "forward": [
+              -0.9175,
+              -0.1259,
+              -0.3772
+            ],
+            "timestamp_sec": 39.69,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_022_f01188_39.69s.png",
+            "filename": "frame_022_f01188_39.69s.png"
+          },
+          {
+            "index": 23,
+            "position": [
+              0.0927,
+              -0.0046,
+              0.325
+            ],
+            "forward": [
+              -0.9202,
+              -0.1588,
+              -0.3578
+            ],
+            "timestamp_sec": 43.3,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_023_f01296_43.30s.png",
+            "filename": "frame_023_f01296_43.30s.png"
+          },
+          {
+            "index": 24,
+            "position": [
+              0.1256,
+              0.0089,
+              0.326
+            ],
+            "forward": [
+              -0.8931,
+              -0.0961,
+              -0.4396
+            ],
+            "timestamp_sec": 46.31,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_024_f01386_46.31s.png",
+            "filename": "frame_024_f01386_46.31s.png"
+          },
+          {
+            "index": 25,
+            "position": [
+              0.1267,
+              0.0007,
+              0.3262
+            ],
+            "forward": [
+              -0.8831,
+              -0.1625,
+              -0.4401
+            ],
+            "timestamp_sec": 47.51,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_025_f01422_47.51s.png",
+            "filename": "frame_025_f01422_47.51s.png"
+          },
+          {
+            "index": 26,
+            "position": [
+              0.1272,
+              0.0024,
+              0.3348
+            ],
+            "forward": [
+              -0.8392,
+              -0.1872,
+              -0.5106
+            ],
+            "timestamp_sec": 48.11,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_026_f01440_48.11s.png",
+            "filename": "frame_026_f01440_48.11s.png"
+          },
+          {
+            "index": 27,
+            "position": [
+              0.0931,
+              0.0174,
+              0.3174
+            ],
+            "forward": [
+              -0.792,
+              -0.2392,
+              -0.5618
+            ],
+            "timestamp_sec": 49.32,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_027_f01476_49.32s.png",
+            "filename": "frame_027_f01476_49.32s.png"
+          },
+          {
+            "index": 28,
+            "position": [
+              0.0622,
+              0.0136,
+              0.2293
+            ],
+            "forward": [
+              -0.8863,
+              -0.253,
+              -0.388
+            ],
+            "timestamp_sec": 51.12,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_028_f01530_51.12s.png",
+            "filename": "frame_028_f01530_51.12s.png"
+          },
+          {
+            "index": 29,
+            "position": [
+              0.0428,
+              0.004,
+              0.1294
+            ],
+            "forward": [
+              -0.8756,
+              -0.2709,
+              -0.3998
+            ],
+            "timestamp_sec": 51.72,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_029_f01548_51.72s.png",
+            "filename": "frame_029_f01548_51.72s.png"
+          },
+          {
+            "index": 30,
+            "position": [
+              0.0612,
+              -0.0082,
+              0.0551
+            ],
+            "forward": [
+              -0.8677,
+              -0.2605,
+              -0.4233
+            ],
+            "timestamp_sec": 52.32,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_030_f01566_52.32s.png",
+            "filename": "frame_030_f01566_52.32s.png"
+          },
+          {
+            "index": 31,
+            "position": [
+              0.0919,
+              -0.008,
+              -0.0159
+            ],
+            "forward": [
+              -0.8798,
+              -0.2842,
+              -0.3811
+            ],
+            "timestamp_sec": 52.92,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_031_f01584_52.92s.png",
+            "filename": "frame_031_f01584_52.92s.png"
+          },
+          {
+            "index": 32,
+            "position": [
+              0.1141,
+              -0.0086,
+              -0.0963
+            ],
+            "forward": [
+              -0.8476,
+              -0.3464,
+              -0.4019
+            ],
+            "timestamp_sec": 53.53,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_032_f01602_53.53s.png",
+            "filename": "frame_032_f01602_53.53s.png"
+          },
+          {
+            "index": 33,
+            "position": [
+              0.1845,
+              -0.0203,
+              -0.1436
+            ],
+            "forward": [
+              -0.8849,
+              -0.3454,
+              -0.3125
+            ],
+            "timestamp_sec": 54.13,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_033_f01620_54.13s.png",
+            "filename": "frame_033_f01620_54.13s.png"
+          },
+          {
+            "index": 34,
+            "position": [
+              0.2244,
+              -0.0141,
+              -0.1569
+            ],
+            "forward": [
+              -0.9436,
+              -0.2709,
+              -0.1902
+            ],
+            "timestamp_sec": 54.73,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_034_f01638_54.73s.png",
+            "filename": "frame_034_f01638_54.73s.png"
+          },
+          {
+            "index": 35,
+            "position": [
+              0.2892,
+              -0.0122,
+              -0.1617
+            ],
+            "forward": [
+              -0.9534,
+              -0.2013,
+              -0.2247
+            ],
+            "timestamp_sec": 55.33,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_035_f01656_55.33s.png",
+            "filename": "frame_035_f01656_55.33s.png"
+          },
+          {
+            "index": 36,
+            "position": [
+              0.3698,
+              0.0123,
+              -0.1805
+            ],
+            "forward": [
+              -0.9285,
+              -0.1935,
+              -0.3169
+            ],
+            "timestamp_sec": 58.94,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_036_f01764_58.94s.png",
+            "filename": "frame_036_f01764_58.94s.png"
+          },
+          {
+            "index": 37,
+            "position": [
+              0.3718,
+              0.0123,
+              -0.1721
+            ],
+            "forward": [
+              -0.9194,
+              -0.1765,
+              -0.3514
+            ],
+            "timestamp_sec": 60.74,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_037_f01818_60.74s.png",
+            "filename": "frame_037_f01818_60.74s.png"
+          },
+          {
+            "index": 38,
+            "position": [
+              0.3725,
+              0.0112,
+              -0.1663
+            ],
+            "forward": [
+              -0.9333,
+              -0.1567,
+              -0.3231
+            ],
+            "timestamp_sec": 61.95,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_038_f01854_61.95s.png",
+            "filename": "frame_038_f01854_61.95s.png"
+          },
+          {
+            "index": 39,
+            "position": [
+              0.3519,
+              0.0113,
+              -0.215
+            ],
+            "forward": [
+              -0.9424,
+              -0.1342,
+              -0.3064
+            ],
+            "timestamp_sec": 64.95,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_039_f01944_64.95s.png",
+            "filename": "frame_039_f01944_64.95s.png"
+          },
+          {
+            "index": 40,
+            "position": [
+              0.3562,
+              0.0084,
+              -0.2969
+            ],
+            "forward": [
+              -0.9431,
+              -0.207,
+              -0.2602
+            ],
+            "timestamp_sec": 66.16,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_040_f01980_66.16s.png",
+            "filename": "frame_040_f01980_66.16s.png"
+          },
+          {
+            "index": 41,
+            "position": [
+              0.3582,
+              0.0075,
+              -0.3287
+            ],
+            "forward": [
+              -0.9502,
+              -0.1543,
+              -0.2708
+            ],
+            "timestamp_sec": 66.76,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_041_f01998_66.76s.png",
+            "filename": "frame_041_f01998_66.76s.png"
+          },
+          {
+            "index": 42,
+            "position": [
+              0.4304,
+              -0.0118,
+              -0.352
+            ],
+            "forward": [
+              -0.9537,
+              -0.0513,
+              -0.2963
+            ],
+            "timestamp_sec": 69.16,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_042_f02070_69.16s.png",
+            "filename": "frame_042_f02070_69.16s.png"
+          },
+          {
+            "index": 43,
+            "position": [
+              0.429,
+              -0.0178,
+              -0.3312
+            ],
+            "forward": [
+              -0.9673,
+              -0.0787,
+              -0.2409
+            ],
+            "timestamp_sec": 71.57,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_043_f02142_71.57s.png",
+            "filename": "frame_043_f02142_71.57s.png"
+          },
+          {
+            "index": 44,
+            "position": [
+              0.4222,
+              -0.013,
+              -0.3291
+            ],
+            "forward": [
+              -0.9726,
+              -0.0789,
+              -0.2187
+            ],
+            "timestamp_sec": 73.97,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_044_f02214_73.97s.png",
+            "filename": "frame_044_f02214_73.97s.png"
+          },
+          {
+            "index": 45,
+            "position": [
+              0.3999,
+              -0.014,
+              -0.3347
+            ],
+            "forward": [
+              -0.965,
+              -0.1033,
+              -0.2412
+            ],
+            "timestamp_sec": 74.58,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_045_f02232_74.58s.png",
+            "filename": "frame_045_f02232_74.58s.png"
+          },
+          {
+            "index": 46,
+            "position": [
+              0.3414,
+              -0.0038,
+              -0.3079
+            ],
+            "forward": [
+              -0.8035,
+              -0.1442,
+              -0.5775
+            ],
+            "timestamp_sec": 75.18,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_046_f02250_75.18s.png",
+            "filename": "frame_046_f02250_75.18s.png"
+          },
+          {
+            "index": 47,
+            "position": [
+              0.2973,
+              0.0021,
+              -0.2803
+            ],
+            "forward": [
+              -0.6803,
+              -0.1458,
+              -0.7183
+            ],
+            "timestamp_sec": 75.78,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_047_f02268_75.78s.png",
+            "filename": "frame_047_f02268_75.78s.png"
+          },
+          {
+            "index": 48,
+            "position": [
+              0.0035,
+              -0.0299,
+              -0.3659
+            ],
+            "forward": [
+              0.7723,
+              -0.0876,
+              -0.6291
+            ],
+            "timestamp_sec": 79.25,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_048_f02372_79.25s_bridge.png",
+            "filename": "frame_048_f02372_79.25s_bridge.png"
+          },
+          {
+            "index": 49,
+            "position": [
+              -0.0025,
+              -0.0307,
+              -0.3678
+            ],
+            "forward": [
+              0.7935,
+              -0.0951,
+              -0.6011
+            ],
+            "timestamp_sec": 79.39,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_049_f02376_79.39s.png",
+            "filename": "frame_049_f02376_79.39s.png"
+          },
+          {
+            "index": 50,
+            "position": [
+              -0.0742,
+              -0.0316,
+              -0.427
+            ],
+            "forward": [
+              0.9647,
+              -0.0929,
+              -0.2466
+            ],
+            "timestamp_sec": 80.59,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_050_f02412_80.59s.png",
+            "filename": "frame_050_f02412_80.59s.png"
+          },
+          {
+            "index": 51,
+            "position": [
+              -0.0975,
+              -0.0323,
+              -0.4053
+            ],
+            "forward": [
+              0.9869,
+              -0.1016,
+              -0.1252
+            ],
+            "timestamp_sec": 81.19,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_051_f02430_81.19s.png",
+            "filename": "frame_051_f02430_81.19s.png"
+          },
+          {
+            "index": 52,
+            "position": [
+              -0.1233,
+              -0.0259,
+              -0.3812
+            ],
+            "forward": [
+              0.988,
+              -0.0302,
+              -0.1515
+            ],
+            "timestamp_sec": 82.39,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_052_f02466_82.39s.png",
+            "filename": "frame_052_f02466_82.39s.png"
+          },
+          {
+            "index": 53,
+            "position": [
+              -0.2213,
+              -0.0151,
+              -0.3571
+            ],
+            "forward": [
+              0.9974,
+              -0.0025,
+              -0.0723
+            ],
+            "timestamp_sec": 83.6,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_053_f02502_83.60s.png",
+            "filename": "frame_053_f02502_83.60s.png"
+          },
+          {
+            "index": 54,
+            "position": [
+              -0.389,
+              -0.0637,
+              -0.3497
+            ],
+            "forward": [
+              0.9803,
+              0.0305,
+              -0.195
+            ],
+            "timestamp_sec": 86.6,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_054_f02592_86.60s.png",
+            "filename": "frame_054_f02592_86.60s.png"
+          },
+          {
+            "index": 55,
+            "position": [
+              -0.3919,
+              -0.0665,
+              -0.3668
+            ],
+            "forward": [
+              0.9822,
+              0.0672,
+              -0.1756
+            ],
+            "timestamp_sec": 89.01,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_055_f02664_89.01s.png",
+            "filename": "frame_055_f02664_89.01s.png"
+          },
+          {
+            "index": 56,
+            "position": [
+              -0.3969,
+              -0.0632,
+              -0.3594
+            ],
+            "forward": [
+              0.9834,
+              0.0498,
+              -0.1744
+            ],
+            "timestamp_sec": 90.81,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_056_f02718_90.81s.png",
+            "filename": "frame_056_f02718_90.81s.png"
+          },
+          {
+            "index": 57,
+            "position": [
+              -0.3893,
+              -0.0433,
+              -0.3556
+            ],
+            "forward": [
+              0.9789,
+              0.0248,
+              -0.2028
+            ],
+            "timestamp_sec": 94.42,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_057_f02826_94.42s.png",
+            "filename": "frame_057_f02826_94.42s.png"
+          },
+          {
+            "index": 58,
+            "position": [
+              -0.381,
+              -0.0492,
+              -0.3335
+            ],
+            "forward": [
+              0.9802,
+              0.0305,
+              -0.1955
+            ],
+            "timestamp_sec": 96.23,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_058_f02880_96.23s.png",
+            "filename": "frame_058_f02880_96.23s.png"
+          },
+          {
+            "index": 59,
+            "position": [
+              -0.3904,
+              -0.0533,
+              -0.2866
+            ],
+            "forward": [
+              0.9977,
+              0.0396,
+              -0.0547
+            ],
+            "timestamp_sec": 97.43,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_059_f02916_97.43s.png",
+            "filename": "frame_059_f02916_97.43s.png"
+          },
+          {
+            "index": 60,
+            "position": [
+              -0.4085,
+              -0.0634,
+              -0.2655
+            ],
+            "forward": [
+              0.9996,
+              0.0146,
+              0.0227
+            ],
+            "timestamp_sec": 98.03,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_060_f02934_98.03s.png",
+            "filename": "frame_060_f02934_98.03s.png"
+          },
+          {
+            "index": 61,
+            "position": [
+              -0.399,
+              -0.0717,
+              -0.2526
+            ],
+            "forward": [
+              0.9909,
+              -0.0102,
+              0.1342
+            ],
+            "timestamp_sec": 98.63,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_061_f02952_98.63s.png",
+            "filename": "frame_061_f02952_98.63s.png"
+          },
+          {
+            "index": 62,
+            "position": [
+              -0.4042,
+              -0.0639,
+              -0.2559
+            ],
+            "forward": [
+              0.9815,
+              -0.0405,
+              0.1872
+            ],
+            "timestamp_sec": 101.04,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_062_f03024_101.04s.png",
+            "filename": "frame_062_f03024_101.04s.png"
+          },
+          {
+            "index": 63,
+            "position": [
+              -0.4064,
+              -0.0344,
+              -0.2513
+            ],
+            "forward": [
+              0.9919,
+              -0.0916,
+              0.0885
+            ],
+            "timestamp_sec": 104.04,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_063_f03114_104.04s.png",
+            "filename": "frame_063_f03114_104.04s.png"
+          },
+          {
+            "index": 64,
+            "position": [
+              -0.4087,
+              -0.0266,
+              -0.2285
+            ],
+            "forward": [
+              0.9888,
+              -0.0487,
+              0.1412
+            ],
+            "timestamp_sec": 106.45,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_064_f03186_106.45s.png",
+            "filename": "frame_064_f03186_106.45s.png"
+          },
+          {
+            "index": 65,
+            "position": [
+              -0.4051,
+              -0.0385,
+              -0.2035
+            ],
+            "forward": [
+              0.9698,
+              -0.0571,
+              0.2369
+            ],
+            "timestamp_sec": 107.05,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_065_f03204_107.05s.png",
+            "filename": "frame_065_f03204_107.05s.png"
+          },
+          {
+            "index": 66,
+            "position": [
+              -0.3832,
+              -0.0445,
+              -0.0773
+            ],
+            "forward": [
+              0.9383,
+              -0.0753,
+              0.3374
+            ],
+            "timestamp_sec": 108.25,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_066_f03240_108.25s.png",
+            "filename": "frame_066_f03240_108.25s.png"
+          },
+          {
+            "index": 67,
+            "position": [
+              -0.4425,
+              -0.0459,
+              0.0725
+            ],
+            "forward": [
+              0.9888,
+              -0.0602,
+              0.1365
+            ],
+            "timestamp_sec": 111.26,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_067_f03330_111.26s.png",
+            "filename": "frame_067_f03330_111.26s.png"
+          },
+          {
+            "index": 68,
+            "position": [
+              -0.441,
+              -0.0466,
+              0.0794
+            ],
+            "forward": [
+              0.9819,
+              -0.0539,
+              0.1816
+            ],
+            "timestamp_sec": 114.87,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_068_f03438_114.87s.png",
+            "filename": "frame_068_f03438_114.87s.png"
+          },
+          {
+            "index": 69,
+            "position": [
+              -0.4382,
+              -0.0408,
+              0.0769
+            ],
+            "forward": [
+              0.9768,
+              -0.0645,
+              0.2041
+            ],
+            "timestamp_sec": 117.28,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_069_f03510_117.28s.png",
+            "filename": "frame_069_f03510_117.28s.png"
+          },
+          {
+            "index": 70,
+            "position": [
+              -0.4342,
+              -0.0439,
+              0.0918
+            ],
+            "forward": [
+              0.9815,
+              -0.0668,
+              0.1792
+            ],
+            "timestamp_sec": 119.68,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_070_f03582_119.68s.png",
+            "filename": "frame_070_f03582_119.68s.png"
+          },
+          {
+            "index": 71,
+            "position": [
+              -0.4373,
+              -0.0438,
+              0.1059
+            ],
+            "forward": [
+              0.9814,
+              -0.0776,
+              0.1755
+            ],
+            "timestamp_sec": 120.28,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_071_f03600_120.28s.png",
+            "filename": "frame_071_f03600_120.28s.png"
+          },
+          {
+            "index": 72,
+            "position": [
+              -0.3361,
+              -0.0626,
+              0.2418
+            ],
+            "forward": [
+              0.9349,
+              -0.072,
+              0.3477
+            ],
+            "timestamp_sec": 121.49,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_072_f03636_121.49s.png",
+            "filename": "frame_072_f03636_121.49s.png"
+          },
+          {
+            "index": 73,
+            "position": [
+              -0.4027,
+              -0.0548,
+              0.3458
+            ],
+            "forward": [
+              0.9652,
+              -0.0952,
+              0.2435
+            ],
+            "timestamp_sec": 125.09,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_073_f03744_125.09s.png",
+            "filename": "frame_073_f03744_125.09s.png"
+          },
+          {
+            "index": 74,
+            "position": [
+              -0.4031,
+              -0.0591,
+              0.3473
+            ],
+            "forward": [
+              0.9748,
+              -0.0979,
+              0.2005
+            ],
+            "timestamp_sec": 125.7,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_074_f03762_125.70s.png",
+            "filename": "frame_074_f03762_125.70s.png"
+          },
+          {
+            "index": 75,
+            "position": [
+              -0.3692,
+              -0.0591,
+              0.3584
+            ],
+            "forward": [
+              0.9664,
+              -0.0885,
+              0.2411
+            ],
+            "timestamp_sec": 126.3,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_075_f03780_126.30s.png",
+            "filename": "frame_075_f03780_126.30s.png"
+          },
+          {
+            "index": 76,
+            "position": [
+              -0.3727,
+              -0.0602,
+              0.3524
+            ],
+            "forward": [
+              0.9637,
+              -0.1018,
+              0.2469
+            ],
+            "timestamp_sec": 128.7,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_076_f03852_128.70s.png",
+            "filename": "frame_076_f03852_128.70s.png"
+          },
+          {
+            "index": 77,
+            "position": [
+              -0.3618,
+              -0.058,
+              0.3595
+            ],
+            "forward": [
+              0.9734,
+              -0.1191,
+              0.1958
+            ],
+            "timestamp_sec": 132.31,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_077_f03960_132.31s.png",
+            "filename": "frame_077_f03960_132.31s.png"
+          },
+          {
+            "index": 78,
+            "position": [
+              -0.3637,
+              -0.0391,
+              0.3569
+            ],
+            "forward": [
+              0.9811,
+              -0.1188,
+              0.153
+            ],
+            "timestamp_sec": 134.12,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_078_f04014_134.12s.png",
+            "filename": "frame_078_f04014_134.12s.png"
+          },
+          {
+            "index": 79,
+            "position": [
+              -0.3467,
+              -0.0382,
+              0.34
+            ],
+            "forward": [
+              0.9169,
+              -0.0765,
+              0.3917
+            ],
+            "timestamp_sec": 134.72,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_079_f04032_134.72s.png",
+            "filename": "frame_079_f04032_134.72s.png"
+          },
+          {
+            "index": 80,
+            "position": [
+              -0.2961,
+              -0.036,
+              0.2833
+            ],
+            "forward": [
+              0.7189,
+              -0.0687,
+              0.6917
+            ],
+            "timestamp_sec": 135.32,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_080_f04050_135.32s.png",
+            "filename": "frame_080_f04050_135.32s.png"
+          },
+          {
+            "index": 81,
+            "position": [
+              -0.0914,
+              -0.0154,
+              -0.0157
+            ],
+            "forward": [
+              0.2099,
+              -0.2012,
+              0.9568
+            ],
+            "timestamp_sec": 137.72,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_081_f04122_137.72s.png",
+            "filename": "frame_081_f04122_137.72s.png"
+          },
+          {
+            "index": 82,
+            "position": [
+              -0.0552,
+              -0.0173,
+              -0.2529
+            ],
+            "forward": [
+              0.0865,
+              -0.1969,
+              0.9766
+            ],
+            "timestamp_sec": 140.73,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_082_f04212_140.73s.png",
+            "filename": "frame_082_f04212_140.73s.png"
+          },
+          {
+            "index": 83,
+            "position": [
+              -0.0209,
+              -0.0062,
+              -0.4756
+            ],
+            "forward": [
+              0.0641,
+              -0.1813,
+              0.9813
+            ],
+            "timestamp_sec": 143.14,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_083_f04284_143.14s.png",
+            "filename": "frame_083_f04284_143.14s.png"
+          },
+          {
+            "index": 84,
+            "position": [
+              -0.0284,
+              0.0113,
+              -0.6332
+            ],
+            "forward": [
+              0.0525,
+              -0.1305,
+              0.9901
+            ],
+            "timestamp_sec": 146.75,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_084_f04392_146.75s.png",
+            "filename": "frame_084_f04392_146.75s.png"
+          },
+          {
+            "index": 85,
+            "position": [
+              -0.03,
+              0.0133,
+              -0.6347
+            ],
+            "forward": [
+              0.0595,
+              -0.1427,
+              0.988
+            ],
+            "timestamp_sec": 147.35,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_085_f04410_147.35s.png",
+            "filename": "frame_085_f04410_147.35s.png"
+          },
+          {
+            "index": 86,
+            "position": [
+              -0.0297,
+              0.0104,
+              -0.6256
+            ],
+            "forward": [
+              0.0504,
+              -0.13,
+              0.9902
+            ],
+            "timestamp_sec": 148.55,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_086_f04446_148.55s.png",
+            "filename": "frame_086_f04446_148.55s.png"
+          },
+          {
+            "index": 87,
+            "position": [
+              -0.0283,
+              -0.0072,
+              -0.663
+            ],
+            "forward": [
+              0.0512,
+              -0.1186,
+              0.9916
+            ],
+            "timestamp_sec": 148.98,
+            "frame_url": "/outputs/indoor/prev_tsdf_b314_191043/frames/frame_087_f04459_148.98s.png",
+            "filename": "frame_087_f04459_148.98s.png"
+          }
+        ],
+        "route_validation": {
+          "total_waypoints": 88,
+          "path_length_m": 5.268,
+          "floor_continuity_ratio": 1.0,
+          "obstacle_clearance_ratio": 0.8409,
+          "max_step_height_m": 0.0486,
+          "elevation_variance_m": 0.0272,
+          "is_single_level": true,
+          "floor_gaps_detected": 0,
+          "wall_penetrations_detected": 0,
+          "eligibility_status": "WALKTHROUGH_READY",
+          "actionable_notes": [
+            "Continuous floor evidence verified along trajectory.",
+            "Safe obstacle clearance verified.",
+            "Single-level elevation confirmed; first-person free-roam enabled."
+          ]
+        },
+        "controls_guide": {
+          "W": "Forward translation",
+          "S": "Backward translation",
+          "A": "Left translation",
+          "D": "Right translation",
+          "U": "Elevate vertically upward",
+          "P": "Lower vertically downward",
+          "Shift": "Sprint (1.9x speed)",
+          "Esc": "Exit walkthrough to orbit inspection",
+          "Mouse": "Look / aim (pitch and yaw)"
+        }
+      },
+      "walkthrough_ready": true
     }
   ],
   "comparison_pairs": [
