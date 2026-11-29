@@ -6,6 +6,45 @@
   "baseline_freeze": "outputs/accuracy_experiment/sprint9_video_to_viewer_release",
   "scenes": [
     {
+      "id": "b314_verified_attempt02",
+      "scene_name": "b314_verified_attempt02",
+      "display_name": "HOSTEL ROOM B-314 \u2014 VERIFIED ROUND 2 SUBMISSION",
+      "subtitle": "88 Frames (29 Windows) | Global ScalableTSDFVolume + PointTriNet (+4,121 tris) | 8K Atlas",
+      "category": "Indoor Architecture",
+      "acceptance_status": "PRODUCTION_PASS",
+      "acceptance_label": "VERIFIED SUBMISSION (B-314)",
+      "description": "Verified B-314 indoor reconstruction from smartphone video (de9ae93a...) via OpenCV frame curation, VGGT-Omega, Umeyama Sim(3) + accepted BA (1.074 px), one global Open3D ScalableTSDFVolume (266,387 base tris), and PointTriNet repair (+4,121 tris across 6 gaps = 270,508 final tris).",
+      "vertex_count": 144912,
+      "triangle_count": 270508,
+      "default_representation": "gltf_glb",
+      "representations": {
+        "gltf_glb": {
+          "type": "glb",
+          "label": "B-314 Verified GLB (49.14 MB)",
+          "glb_url": "./models/b314_room_photographic_model.glb",
+          "file_size_bytes": 51526276,
+          "sha256": "a57278a96e395cdfb646fdc32559f0895c362caa26e454dee9637149d5ec8f77",
+          "available": true
+        }
+      },
+      "initial_camera": {
+        "position": [
+          0.35,
+          0.85,
+          1.35
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      "source_video_provenance": {
+        "filename": "WhatsApp Video 2026-11-01 at 19.10.43.mp4",
+        "sha256": "de9ae93a43cb15eaa62339d159d920592439d827a587851c1ed45b5d42052454"
+      }
+    },
+    {
       "id": "indoor_candidate_lab_185144_boundary_aligned",
       "scene_name": "indoor_candidate_lab_185144_boundary_aligned",
       "display_name": "RRU COMPUTER LAB \u2014 BOUNDARY-ALIGNED CANDIDATE",

@@ -1,0 +1,8 @@
+DRIVE_FOLDER=https://drive.google.com/drive/folders/1mk_6jUJkOGVPyAHYJJdNOEVftfiwQVWG?usp=drive_link
+LIVE_WEB_APP=[PENDING_VERCEL_DEPLOY]
+DIRECT_B314_WALKTHROUGH=[PENDING_VERCEL_DEPLOY]/?scene=b314_verified_attempt02
+GITHUB_REPO=https://github.com/PrathmeshPP/FORGE/tree/feature/user-workspace
+ABSTRACT_SOP=https://github.com/PrathmeshPP/FORGE/blob/feature/user-workspace/submission/Technical_Abstract_Round2.md
+WALKTHROUGH_VIDEO=[PENDING_TEAM_DEMO_VIDEO_URL]
+RAW_CAPTURE_LOG=https://github.com/PrathmeshPP/FORGE/blob/feature/user-workspace/submission/raw_capture/capture_log.csv
+FINAL_B314_GLB=https://github.com/PrathmeshPP/FORGE/blob/feature/user-workspace/viewer/public/models/b314_room_photographic_model.glb
