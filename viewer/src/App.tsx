@@ -72,7 +72,7 @@ export const App: React.FC = () => {
       const url = new URL(window.location.href);
       url.searchParams.set('scene', scene.id);
       window.history.replaceState(null, '', url.toString());
-    } catch (_) {}
+    } catch (_) { }
   };
 
   // Toggle comparison mode
